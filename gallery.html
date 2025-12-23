@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - The Valorian</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/hero-minimal.css">
+    <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-minimal">
+        <div class="nav-container">
+            <a href="index-minimal.html" class="nav-logo">
+                <img src="images/logo.png" alt="The Valorian" class="logo-image">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index-minimal.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="dining.html" class="nav-link">Dining & Bars</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="offers.html" class="nav-link">Offers</a></li>
+                <li><a href="story.html" class="nav-link">Story</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="#" class="nav-cta">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- GALLERY HERO -->
+    <section class="gallery-hero">
+        <div class="container-minimal">
+            <div class="section-header-minimal" style="text-align: center; max-width: 700px; margin: 0 auto;">
+                <p class="section-eyebrow-minimal">Visual Journey</p>
+                <h1 class="section-title-minimal" style="font-size: clamp(42px, 5vw, 64px);">Gallery</h1>
+                <p class="section-description-minimal">
+                    A curated collection of moments, spaces, and details that define The Valorian experience.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY FILTERS -->
+    <section class="gallery-filters-section">
+        <div class="container-minimal">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="rooms">Rooms</button>
+                <button class="filter-btn" data-filter="lobby">Lobby</button>
+                <button class="filter-btn" data-filter="rooftop">Rooftop</button>
+                <button class="filter-btn" data-filter="dining">Dining</button>
+                <button class="filter-btn" data-filter="details">Details</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY GRID -->
+    <section class="gallery-section">
+        <div class="container-minimal">
+            <div class="gallery-grid" id="galleryGrid">
+
+                <!-- Gallery Item 1 -->
+                <article class="gallery-item" data-category="rooms">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&h=600&fit=crop&q=90"
+                             alt="Deluxe King Room"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Deluxe King Room</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 2 -->
+                <article class="gallery-item" data-category="lobby">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=800&h=1000&fit=crop&q=90"
+                             alt="Lobby Lounge"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Lobby Lounge</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 3 -->
+                <article class="gallery-item" data-category="rooftop">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&h=600&fit=crop&q=90"
+                             alt="Rooftop at Sunset"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Rooftop at Sunset</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 4 -->
+                <article class="gallery-item" data-category="rooms">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=800&fit=crop&q=90"
+                             alt="Studio Suite"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Studio Suite</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 5 -->
+                <article class="gallery-item" data-category="details">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=800&h=1000&fit=crop&q=90"
+                             alt="Interior Details"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Curated Details</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 6 -->
+                <article class="gallery-item" data-category="dining">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop&q=90"
+                             alt="Dining Experience"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Dining</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 7 -->
+                <article class="gallery-item" data-category="rooms">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?w=800&h=600&fit=crop&q=90"
+                             alt="Penthouse Suite"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Penthouse Suite</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 8 -->
+                <article class="gallery-item" data-category="lobby">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=1000&fit=crop&q=90"
+                             alt="Lobby Architecture"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Architectural Lines</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 9 -->
+                <article class="gallery-item" data-category="rooftop">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&h=800&fit=crop&q=90"
+                             alt="Evening Rooftop"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Evening Views</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 10 -->
+                <article class="gallery-item" data-category="details">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&h=600&fit=crop&q=90"
+                             alt="Bedroom Details"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Bedside Moment</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 11 -->
+                <article class="gallery-item" data-category="dining">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&h=1000&fit=crop&q=90"
+                             alt="Bar Service"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Cocktail Hour</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gallery Item 12 -->
+                <article class="gallery-item" data-category="rooms">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&h=600&fit=crop&q=90"
+                             alt="Bathroom Luxury"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <p class="gallery-caption">Spa-Like Bath</p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev">&#8249;</button>
+        <button class="lightbox-next" id="lightboxNext">&#8250;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer-minimal">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="footer-logo">
+                        <img src="images/logo.png" alt="The Valorian" class="footer-logo-image">
+                    </span>
+                    <p class="footer-tagline">
+                        A fever dream in white. Where elegance flirts with temptation on the Sunset Strip.
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="index-minimal.html">Home</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="dining.html">Dining & Bars</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="offers.html">Offers</a></li>
+                        <li><a href="story.html">Story</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Book a Stay</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column footer-contact">
+                    <h4>Connect</h4>
+                    <p>8440 Sunset Boulevard<br>West Hollywood, CA 90069</p>
+                    <p><a href="tel:+13105551234">(310) 555-1234</a></p>
+                    <p><a href="mailto:hello@thevalorian.com">hello@thevalorian.com</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2025 The Valorian. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/gallery.js"></script>
+
+</body>
+</html>
